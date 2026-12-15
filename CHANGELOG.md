@@ -1,11 +1,11 @@
 # Yii PSR Emitter Change Log
 
-## 1.0.2 under development
+## 1.0.2 December 15, 2026
 
-- Enh #21: Add PHP 8.6 support (@dyaskur)
 - Chg #20: Replace Psalm with PHPStan (@vjik)
-- Bug #8: Fix closure response with failure (@Tigrov)
 - Enh #20: Narrow result type of `HeadersHaveBeenSentException::getSolution()` to `string` (@vjik)
+- Enh #21: Add PHP 8.6 support (@dyaskur)
+- Bug #8: Fix closure response with failure (@Tigrov)
 
 ## 1.0.1 December 20, 2025
 
