@@ -1,5 +1,9 @@
 # Yii PSR Emitter Change Log
 
+## 1.0.3 under development
+
+- no changes in this release.
+
 ## 1.0.2 December 15, 2026
 
 - Chg #20: Replace Psalm with PHPStan (@vjik)
